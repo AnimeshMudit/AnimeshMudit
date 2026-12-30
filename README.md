@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Animesh Mudit
 
-### B.Tech CSE Student | Backend Developer
+### B.Tech CSE Student | Aspiring AI Engineer
 
 <img src="https://komarev.com/ghpvc/?username=AnimeshMudit&label=Profile%20views&color=F72585&style=flat" alt="profile views" />
 
