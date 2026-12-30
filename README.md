@@ -48,7 +48,6 @@
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=AnimeshMudit&show_icons=true&theme=radical&hide_border=true&cache_seconds=1800" alt="GitHub stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AnimeshMudit&layout=compact&theme=radical&hide_border=true&cache_seconds=1800" alt="Top languages" />
 </p>
 
 ---
