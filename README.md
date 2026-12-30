@@ -61,7 +61,6 @@
 | [Crafty Mind Studio](https://github.com/AnimeshMudit/CraftyMinds) · [live](https://www.craftymindstudio.in/) | Storefront for handcrafted art, with checkout and an admin console. | Next.js, Supabase, Razorpay |
 | [IdeaPad Control](https://github.com/AnimeshMudit/ideapad-control) | Control panel for Lenovo IdeaPad laptops on Linux. | Rust |
 | [Rezolve](https://github.com/Hack-Quest/Rezolve) (team) | Four-agent pipeline that turns a security alert into an action plan. | Python, Ollama, Groq |
-| [TSV Viewer](https://github.com/AnimeshMudit/tsv) | Offline viewer for very large TSV files. | TypeScript |
 
 ---
 
