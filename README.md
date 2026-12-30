@@ -14,7 +14,6 @@
 - 🎓 B.Tech (CSE) student at PSIT Kanpur, 2024–2028
 - 💻 Building backends in Python and FastAPI, with RAG and full-stack projects
 - 🐧 Writing a Linux hardware control panel in Rust
-- 🧩 130+ LeetCode problems solved in Python
 - 📜 IBM RAG and Agentic AI certificate (June 2026)
 - 📍 Kanpur, Uttar Pradesh, India
 
